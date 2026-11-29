@@ -1,7 +1,9 @@
 {
   "version": 4,
-  "updatedAt": "2026-11-29T13:56:58.862Z",
-  "blockedImages": [],
+  "updatedAt": "2026-11-29T13:57:29.374Z",
+  "blockedImages": [
+    "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Exocet_AM39_P1220892.jpg/960px-Exocet_AM39_P1220892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+  ],
   "items": [
     {
       "id": "su27",
