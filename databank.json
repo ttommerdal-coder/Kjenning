@@ -1,0 +1,1755 @@
+{
+  "version": 4,
+  "updatedAt": "2026-11-29T13:55:18.136Z",
+  "blockedImages": [],
+  "items": [
+    {
+      "id": "su27",
+      "navn": "Su-27 (Flanker-B)",
+      "nato": "Flanker-B",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-27",
+        "Su27",
+        "Flanker-B",
+        "Flanker B",
+        "Sukhoi Su-27"
+      ],
+      "ligner_paa": [
+        "su30sm",
+        "su33",
+        "su35s",
+        "mig29"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-27"
+      ],
+      "wikiTitle": "Sukhoi_Su-27",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su30sm",
+      "navn": "Su-30SM (Flanker-H)",
+      "nato": "Flanker-H",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-30",
+        "Su30",
+        "Su-30SM",
+        "Su30SM",
+        "Flanker-H",
+        "Flanker H",
+        "Flanker-C"
+      ],
+      "ligner_paa": [
+        "su27",
+        "su33",
+        "su35s",
+        "su34"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-30SM",
+        "Sukhoi Su-30"
+      ],
+      "wikiTitle": "Sukhoi_Su-30",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su33",
+      "navn": "Su-33 (Flanker-D)",
+      "nato": "Flanker-D",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-33",
+        "Su33",
+        "Flanker-D",
+        "Flanker D",
+        "Su-27K"
+      ],
+      "ligner_paa": [
+        "su27",
+        "su30sm",
+        "su35s",
+        "su34"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-33"
+      ],
+      "wikiTitle": "Sukhoi_Su-33",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su34",
+      "navn": "Su-34 (Fullback)",
+      "nato": "Fullback",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-34",
+        "Su34",
+        "Fullback",
+        "Sukhoi Su-34"
+      ],
+      "ligner_paa": [
+        "su30sm",
+        "su33",
+        "su24",
+        "su27"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-34"
+      ],
+      "wikiTitle": "Sukhoi_Su-34",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su35s",
+      "navn": "Su-35S (Flanker-E)",
+      "nato": "Flanker-E",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-35",
+        "Su35",
+        "Su-35S",
+        "Su35S",
+        "Flanker-E",
+        "Flanker E"
+      ],
+      "ligner_paa": [
+        "su27",
+        "su30sm",
+        "su33",
+        "su57"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-35S",
+        "Sukhoi Su-35"
+      ],
+      "wikiTitle": "Sukhoi_Su-35",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su57",
+      "navn": "Su-57 (Felon)",
+      "nato": "Felon",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-57",
+        "Su57",
+        "Felon",
+        "Sukhoi Su-57"
+      ],
+      "ligner_paa": [
+        "f22",
+        "f35a",
+        "su35s"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-57"
+      ],
+      "wikiTitle": "Sukhoi_Su-57",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "mig29",
+      "navn": "MiG-29 (Fulcrum)",
+      "nato": "Fulcrum",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "MiG-29",
+        "MiG29",
+        "MiG-29K",
+        "MiG-29SMT",
+        "Fulcrum"
+      ],
+      "ligner_paa": [
+        "su27",
+        "su33",
+        "mig31",
+        "fa18"
+      ],
+      "commonsCats": [
+        "Mikoyan-Gurevich MiG-29"
+      ],
+      "wikiTitle": "Mikoyan_MiG-29",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "mig31",
+      "navn": "MiG-31 (Foxhound)",
+      "nato": "Foxhound",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "MiG-31",
+        "MiG31",
+        "MiG-31BM",
+        "MiG-31K",
+        "Foxhound"
+      ],
+      "ligner_paa": [
+        "mig29",
+        "su24",
+        "f15e",
+        "su27"
+      ],
+      "commonsCats": [
+        "Mikoyan-Gurevich MiG-31"
+      ],
+      "wikiTitle": "Mikoyan_MiG-31",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su24",
+      "navn": "Su-24 (Fencer)",
+      "nato": "Fencer",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-24",
+        "Su24",
+        "Su-24M",
+        "Su-24MR",
+        "Fencer"
+      ],
+      "ligner_paa": [
+        "mig31",
+        "tu22m3",
+        "su34"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-24"
+      ],
+      "wikiTitle": "Sukhoi_Su-24",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "su25",
+      "navn": "Su-25 (Frogfoot)",
+      "nato": "Frogfoot",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Su-25",
+        "Su25",
+        "Su-25SM",
+        "Frogfoot"
+      ],
+      "ligner_paa": [
+        "a10",
+        "su24",
+        "mig29"
+      ],
+      "commonsCats": [
+        "Sukhoi Su-25"
+      ],
+      "wikiTitle": "Sukhoi_Su-25",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu95ms",
+      "navn": "Tu-95MS (Bear-H)",
+      "nato": "Bear-H",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-95",
+        "Tu95",
+        "Tu-95MS",
+        "Bear-H",
+        "Bear H"
+      ],
+      "ligner_paa": [
+        "tu142m",
+        "tu142mr",
+        "an22"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-95MS",
+        "Tupolev Tu-95"
+      ],
+      "wikiTitle": "Tupolev_Tu-95",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu142m",
+      "navn": "Tu-142M (Bear-F)",
+      "nato": "Bear-F",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-142M",
+        "Tu142M",
+        "Bear-F",
+        "Bear F"
+      ],
+      "ligner_paa": [
+        "tu95ms",
+        "tu142mr",
+        "il38"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-142"
+      ],
+      "wikiTitle": "Tupolev_Tu-142",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu142mr",
+      "navn": "Tu-142MR (Bear-J)",
+      "nato": "Bear-J",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-142MR",
+        "Tu142MR",
+        "Bear-J",
+        "Bear J"
+      ],
+      "ligner_paa": [
+        "tu142m",
+        "tu95ms"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-142MR",
+        "Tupolev Tu-142"
+      ],
+      "wikiTitle": "Tupolev_Tu-142",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu22m3",
+      "navn": "Tu-22M3 (Backfire)",
+      "nato": "Backfire",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-22M",
+        "Tu-22M3",
+        "Tu22M3",
+        "Backfire",
+        "Backfire-C"
+      ],
+      "ligner_paa": [
+        "tu160",
+        "b1b",
+        "su24"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-22M3",
+        "Tupolev Tu-22M"
+      ],
+      "wikiTitle": "Tupolev_Tu-22M",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu160",
+      "navn": "Tu-160 (Blackjack)",
+      "nato": "Blackjack",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-160",
+        "Tu160",
+        "Tu-160M",
+        "Blackjack"
+      ],
+      "ligner_paa": [
+        "b1b",
+        "tu22m3"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-160"
+      ],
+      "wikiTitle": "Tupolev_Tu-160",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "il20m",
+      "navn": "Il-20M (Coot-A)",
+      "nato": "Coot-A",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Il-20",
+        "Il-20M",
+        "Il20",
+        "Coot-A",
+        "Coot A"
+      ],
+      "ligner_paa": [
+        "il22m",
+        "il38",
+        "an12"
+      ],
+      "commonsCats": [
+        "Ilyushin Il-20M",
+        "Ilyushin Il-20"
+      ],
+      "wikiTitle": "Ilyushin_Il-20",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "il22m",
+      "navn": "Il-22M (Coot-B)",
+      "nato": "Coot-B",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Il-22",
+        "Il-22M",
+        "Il22",
+        "Coot-B",
+        "Coot B"
+      ],
+      "ligner_paa": [
+        "il20m",
+        "il38",
+        "an12"
+      ],
+      "commonsCats": [
+        "Ilyushin Il-22M",
+        "Ilyushin Il-22"
+      ],
+      "wikiTitle": "Ilyushin_Il-22",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "il38",
+      "navn": "Il-38 (May)",
+      "nato": "May",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Il-38",
+        "Il38",
+        "Il-38N",
+        "May"
+      ],
+      "ligner_paa": [
+        "il20m",
+        "il22m",
+        "tu142m",
+        "p8a"
+      ],
+      "commonsCats": [
+        "Ilyushin Il-38"
+      ],
+      "wikiTitle": "Ilyushin_Il-38",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "il78",
+      "navn": "Il-78 (Midas)",
+      "nato": "Midas",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Il-78",
+        "Il78",
+        "Il-78M",
+        "Midas"
+      ],
+      "ligner_paa": [
+        "il76",
+        "a50",
+        "c17"
+      ],
+      "commonsCats": [
+        "Ilyushin Il-78"
+      ],
+      "wikiTitle": "Ilyushin_Il-78",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "a50",
+      "navn": "A-50 (Mainstay)",
+      "nato": "Mainstay",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "A-50",
+        "A50",
+        "A-50U",
+        "Beriev A-50",
+        "Mainstay"
+      ],
+      "ligner_paa": [
+        "il76",
+        "il78",
+        "e3"
+      ],
+      "commonsCats": [
+        "Beriev A-50"
+      ],
+      "wikiTitle": "Beriev_A-50",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "tu214r",
+      "navn": "Tu-214R",
+      "nato": "Tu-214R",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Tu-214R",
+        "Tu214R",
+        "Tupolev Tu-214R"
+      ],
+      "ligner_paa": [
+        "p8a",
+        "il20m",
+        "kc135"
+      ],
+      "commonsCats": [
+        "Tupolev Tu-214R"
+      ],
+      "wikiTitle": "Tupolev_Tu-214R",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "il76",
+      "navn": "Il-76 (Candid)",
+      "nato": "Candid",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Il-76",
+        "Il76",
+        "Il-76MD",
+        "Candid"
+      ],
+      "ligner_paa": [
+        "il78",
+        "a50",
+        "c17",
+        "an124"
+      ],
+      "commonsCats": [
+        "Ilyushin Il-76"
+      ],
+      "wikiTitle": "Ilyushin_Il-76",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "an124",
+      "navn": "An-124 (Condor)",
+      "nato": "Condor",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "An-124",
+        "An124",
+        "Ruslan",
+        "Condor"
+      ],
+      "ligner_paa": [
+        "il76",
+        "c17",
+        "an22"
+      ],
+      "commonsCats": [
+        "Antonov An-124"
+      ],
+      "wikiTitle": "Antonov_An-124_Ruslan",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "an22",
+      "navn": "An-22 (Cock)",
+      "nato": "Cock",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "An-22",
+        "An22",
+        "Antei",
+        "Cock"
+      ],
+      "ligner_paa": [
+        "an124",
+        "tu95ms",
+        "an12"
+      ],
+      "commonsCats": [
+        "Antonov An-22"
+      ],
+      "wikiTitle": "Antonov_An-22",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "an12",
+      "navn": "An-12 (Cub)",
+      "nato": "Cub",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "An-12",
+        "An12",
+        "Cub",
+        "Antonov An-12"
+      ],
+      "ligner_paa": [
+        "an26",
+        "an22",
+        "c130j"
+      ],
+      "commonsCats": [
+        "Antonov An-12"
+      ],
+      "wikiTitle": "Antonov_An-12",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "an26",
+      "navn": "An-26 (Curl)",
+      "nato": "Curl",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "An-26",
+        "An26",
+        "Curl",
+        "Antonov An-26"
+      ],
+      "ligner_paa": [
+        "an12",
+        "il20m",
+        "c130j"
+      ],
+      "commonsCats": [
+        "Antonov An-26"
+      ],
+      "wikiTitle": "Antonov_An-26",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "mi24",
+      "navn": "Mi-24/35 (Hind)",
+      "nato": "Hind",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Mi-24",
+        "Mi24",
+        "Mi-35",
+        "Mi35",
+        "Hind"
+      ],
+      "ligner_paa": [
+        "mi28",
+        "mi8",
+        "ka52",
+        "ah64"
+      ],
+      "commonsCats": [
+        "Mil Mi-24"
+      ],
+      "wikiTitle": "Mil_Mi-24",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "mi28",
+      "navn": "Mi-28 (Havoc)",
+      "nato": "Havoc",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Mi-28",
+        "Mi28",
+        "Mi-28N",
+        "Havoc"
+      ],
+      "ligner_paa": [
+        "ah64",
+        "mi24",
+        "ka52"
+      ],
+      "commonsCats": [
+        "Mil Mi-28"
+      ],
+      "wikiTitle": "Mil_Mi-28",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "ka52",
+      "navn": "Ka-52 (Alligator)",
+      "nato": "Hokum-B",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Ka-52",
+        "Ka52",
+        "Alligator",
+        "Hokum-B"
+      ],
+      "ligner_paa": [
+        "mi28",
+        "mi24",
+        "ah64"
+      ],
+      "commonsCats": [
+        "Kamov Ka-52"
+      ],
+      "wikiTitle": "Kamov_Ka-50",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "mi8",
+      "navn": "Mi-8/17 (Hip)",
+      "nato": "Hip",
+      "kategori": "Russiske fly & helikoptre",
+      "alias": [
+        "Mi-8",
+        "Mi8",
+        "Mi-17",
+        "Mi17",
+        "Hip"
+      ],
+      "ligner_paa": [
+        "mi24",
+        "uh60",
+        "ch47"
+      ],
+      "commonsCats": [
+        "Mil Mi-8"
+      ],
+      "wikiTitle": "Mil_Mi-8",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "f35a",
+      "navn": "F-35A Lightning II",
+      "nato": "F-35A",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "F-35",
+        "F35",
+        "F-35A",
+        "F35A",
+        "Lightning II"
+      ],
+      "ligner_paa": [
+        "f22",
+        "su57",
+        "fa18"
+      ],
+      "commonsCats": [
+        "Lockheed Martin F-35A Lightning II",
+        "Lockheed Martin F-35 Lightning II"
+      ],
+      "wikiTitle": "Lockheed_Martin_F-35_Lightning_II",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "f16",
+      "navn": "F-16 Fighting Falcon",
+      "nato": "F-16",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "F-16",
+        "F16",
+        "Fighting Falcon",
+        "Viper"
+      ],
+      "ligner_paa": [
+        "gripen",
+        "f35a",
+        "fa18"
+      ],
+      "commonsCats": [
+        "General Dynamics F-16 Fighting Falcon"
+      ],
+      "wikiTitle": "General_Dynamics_F-16_Fighting_Falcon",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "f15e",
+      "navn": "F-15E Strike Eagle",
+      "nato": "F-15E",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "F-15",
+        "F15",
+        "F-15E",
+        "F15E",
+        "Strike Eagle",
+        "Eagle"
+      ],
+      "ligner_paa": [
+        "mig31",
+        "fa18",
+        "su27",
+        "f22"
+      ],
+      "commonsCats": [
+        "McDonnell Douglas F-15E Strike Eagle",
+        "McDonnell Douglas F-15 Eagle"
+      ],
+      "wikiTitle": "McDonnell_Douglas_F-15E_Strike_Eagle",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "fa18",
+      "navn": "F/A-18E/F Super Hornet",
+      "nato": "F/A-18E/F",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "F-18",
+        "F18",
+        "FA-18",
+        "F/A-18",
+        "Super Hornet",
+        "Hornet"
+      ],
+      "ligner_paa": [
+        "f15e",
+        "mig29",
+        "f35a"
+      ],
+      "commonsCats": [
+        "Boeing F/A-18E/F Super Hornet"
+      ],
+      "wikiTitle": "Boeing_F/A-18E/F_Super_Hornet",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "f22",
+      "navn": "F-22 Raptor",
+      "nato": "F-22",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "F-22",
+        "F22",
+        "Raptor"
+      ],
+      "ligner_paa": [
+        "f35a",
+        "su57",
+        "f15e"
+      ],
+      "commonsCats": [
+        "Lockheed Martin F-22 Raptor"
+      ],
+      "wikiTitle": "Lockheed_Martin_F-22_Raptor",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "typhoon",
+      "navn": "Eurofighter Typhoon",
+      "nato": "Typhoon",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "Eurofighter",
+        "Typhoon",
+        "EF2000",
+        "EF-2000"
+      ],
+      "ligner_paa": [
+        "rafale",
+        "gripen"
+      ],
+      "commonsCats": [
+        "Eurofighter Typhoon"
+      ],
+      "wikiTitle": "Eurofighter_Typhoon",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "rafale",
+      "navn": "Dassault Rafale",
+      "nato": "Rafale",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "Rafale",
+        "Dassault Rafale"
+      ],
+      "ligner_paa": [
+        "typhoon",
+        "gripen"
+      ],
+      "commonsCats": [
+        "Dassault Rafale"
+      ],
+      "wikiTitle": "Dassault_Rafale",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "gripen",
+      "navn": "Saab JAS 39 Gripen",
+      "nato": "JAS 39",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "Gripen",
+        "JAS 39",
+        "JAS39",
+        "Saab Gripen"
+      ],
+      "ligner_paa": [
+        "typhoon",
+        "rafale",
+        "f16"
+      ],
+      "commonsCats": [
+        "Saab JAS 39 Gripen"
+      ],
+      "wikiTitle": "Saab_JAS_39_Gripen",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "a10",
+      "navn": "A-10 Thunderbolt II",
+      "nato": "A-10",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "A-10",
+        "A10",
+        "Warthog",
+        "Thunderbolt II"
+      ],
+      "ligner_paa": [
+        "su25"
+      ],
+      "commonsCats": [
+        "Fairchild Republic A-10 Thunderbolt II"
+      ],
+      "wikiTitle": "Fairchild_Republic_A-10_Thunderbolt_II",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "b52",
+      "navn": "B-52 Stratofortress",
+      "nato": "B-52",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "B-52",
+        "B52",
+        "Stratofortress",
+        "BUFF"
+      ],
+      "ligner_paa": [
+        "b1b",
+        "tu95ms",
+        "kc135"
+      ],
+      "commonsCats": [
+        "Boeing B-52 Stratofortress"
+      ],
+      "wikiTitle": "Boeing_B-52_Stratofortress",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "b1b",
+      "navn": "B-1B Lancer",
+      "nato": "B-1B",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "B-1",
+        "B-1B",
+        "B1B",
+        "Lancer"
+      ],
+      "ligner_paa": [
+        "tu160",
+        "tu22m3",
+        "b52"
+      ],
+      "commonsCats": [
+        "Rockwell B-1B Lancer"
+      ],
+      "wikiTitle": "Rockwell_B-1_Lancer",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "b2",
+      "navn": "B-2 Spirit",
+      "nato": "B-2",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "B-2",
+        "B2",
+        "Spirit"
+      ],
+      "ligner_paa": [
+        "b1b",
+        "b52"
+      ],
+      "commonsCats": [
+        "Northrop Grumman B-2 Spirit"
+      ],
+      "wikiTitle": "Northrop_B-2_Spirit",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "p8a",
+      "navn": "P-8A Poseidon",
+      "nato": "P-8A",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "P-8",
+        "P8",
+        "P-8A",
+        "P8A",
+        "Poseidon"
+      ],
+      "ligner_paa": [
+        "kc135",
+        "a330mrtt",
+        "tu214r",
+        "il38"
+      ],
+      "commonsCats": [
+        "Boeing P-8 Poseidon"
+      ],
+      "wikiTitle": "Boeing_P-8_Poseidon",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "e3",
+      "navn": "E-3 Sentry",
+      "nato": "E-3 AWACS",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "E-3",
+        "E3",
+        "Sentry",
+        "AWACS"
+      ],
+      "ligner_paa": [
+        "a50",
+        "kc135",
+        "p8a"
+      ],
+      "commonsCats": [
+        "Boeing E-3 Sentry"
+      ],
+      "wikiTitle": "Boeing_E-3_Sentry",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "kc135",
+      "navn": "KC-135 Stratotanker",
+      "nato": "KC-135",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "KC-135",
+        "KC135",
+        "Stratotanker"
+      ],
+      "ligner_paa": [
+        "a330mrtt",
+        "e3",
+        "p8a"
+      ],
+      "commonsCats": [
+        "Boeing KC-135 Stratotanker"
+      ],
+      "wikiTitle": "Boeing_KC-135_Stratotanker",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "a330mrtt",
+      "navn": "Airbus A330 MRTT",
+      "nato": "A330 MRTT",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "A330 MRTT",
+        "A-330 MRTT",
+        "MRTT",
+        "Voyager"
+      ],
+      "ligner_paa": [
+        "kc135",
+        "p8a"
+      ],
+      "commonsCats": [
+        "Airbus A330 MRTT"
+      ],
+      "wikiTitle": "Airbus_A330_MRTT",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "c130j",
+      "navn": "C-130J Super Hercules",
+      "nato": "C-130J",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "C-130",
+        "C130",
+        "C-130J",
+        "Hercules",
+        "Super Hercules"
+      ],
+      "ligner_paa": [
+        "a400m",
+        "an12",
+        "c17"
+      ],
+      "commonsCats": [
+        "Lockheed Martin C-130J Super Hercules"
+      ],
+      "wikiTitle": "Lockheed_Martin_C-130J_Super_Hercules",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "c17",
+      "navn": "C-17 Globemaster III",
+      "nato": "C-17",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "C-17",
+        "C17",
+        "Globemaster",
+        "Globemaster III"
+      ],
+      "ligner_paa": [
+        "il76",
+        "a400m",
+        "an124"
+      ],
+      "commonsCats": [
+        "Boeing C-17 Globemaster III"
+      ],
+      "wikiTitle": "Boeing_C-17_Globemaster_III",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "a400m",
+      "navn": "Airbus A400M Atlas",
+      "nato": "A400M",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "A400M",
+        "A-400M",
+        "Atlas"
+      ],
+      "ligner_paa": [
+        "c130j",
+        "c17",
+        "an22"
+      ],
+      "commonsCats": [
+        "Airbus A400M Atlas"
+      ],
+      "wikiTitle": "Airbus_A400M_Atlas",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "ah64",
+      "navn": "AH-64 Apache",
+      "nato": "AH-64",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "AH-64",
+        "AH64",
+        "Apache"
+      ],
+      "ligner_paa": [
+        "mi28",
+        "ka52",
+        "mi24"
+      ],
+      "commonsCats": [
+        "Boeing AH-64 Apache"
+      ],
+      "wikiTitle": "Boeing_AH-64_Apache",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "uh60",
+      "navn": "UH-60 Black Hawk",
+      "nato": "UH-60",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "UH-60",
+        "UH60",
+        "MH-60",
+        "Black Hawk",
+        "Blackhawk",
+        "Seahawk"
+      ],
+      "ligner_paa": [
+        "mi8",
+        "ch47"
+      ],
+      "commonsCats": [
+        "Sikorsky UH-60 Black Hawk"
+      ],
+      "wikiTitle": "Sikorsky_UH-60_Black_Hawk",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "ch47",
+      "navn": "CH-47 Chinook",
+      "nato": "CH-47",
+      "kategori": "Vestlige fly & helikoptre",
+      "alias": [
+        "CH-47",
+        "CH47",
+        "Chinook"
+      ],
+      "ligner_paa": [
+        "uh60",
+        "mi8"
+      ],
+      "commonsCats": [
+        "Boeing CH-47 Chinook"
+      ],
+      "wikiTitle": "Boeing_CH-47_Chinook",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa10",
+      "navn": "SA-10 Grumble (S-300PS/PM)",
+      "nato": "SA-10 Grumble",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-10",
+        "SA10",
+        "Grumble",
+        "S-300PS",
+        "S-300PT",
+        "S300PS"
+      ],
+      "ligner_paa": [
+        "sa20",
+        "sa21",
+        "sa12"
+      ],
+      "commonsCats": [
+        "S-300PS",
+        "S-300P"
+      ],
+      "wikiTitle": "S-300_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa11",
+      "navn": "SA-11 Gadfly (Buk-M1)",
+      "nato": "SA-11 Gadfly",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-11",
+        "SA11",
+        "Gadfly",
+        "Buk-M1",
+        "Buk M1",
+        "9K37"
+      ],
+      "ligner_paa": [
+        "sa17",
+        "sa27",
+        "sa15"
+      ],
+      "commonsCats": [
+        "9K37 Buk",
+        "9A310"
+      ],
+      "wikiTitle": "Buk_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa12",
+      "navn": "SA-12/SA-23 Gladiator/Giant (S-300V)",
+      "nato": "SA-12 / SA-23",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-12",
+        "SA12",
+        "SA-23",
+        "SA23",
+        "S-300V",
+        "S-300V4",
+        "S300V",
+        "Gladiator",
+        "Giant"
+      ],
+      "ligner_paa": [
+        "sa10",
+        "sa20",
+        "sa21",
+        "sa27"
+      ],
+      "commonsCats": [
+        "S-300V",
+        "S-300V4"
+      ],
+      "wikiTitle": "S-300V",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa15",
+      "navn": "SA-15 Gauntlet (Tor)",
+      "nato": "SA-15 Gauntlet",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-15",
+        "SA15",
+        "Gauntlet",
+        "Tor",
+        "Tor-M1",
+        "Tor-M2",
+        "9K330"
+      ],
+      "ligner_paa": [
+        "sa11",
+        "sa22",
+        "sa17"
+      ],
+      "commonsCats": [
+        "9K330 Tor",
+        "Tor-M2"
+      ],
+      "wikiTitle": "Tor_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa17",
+      "navn": "SA-17 Grizzly (Buk-M2)",
+      "nato": "SA-17 Grizzly",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-17",
+        "SA17",
+        "Grizzly",
+        "Buk-M2",
+        "Buk M2",
+        "9K317"
+      ],
+      "ligner_paa": [
+        "sa11",
+        "sa27",
+        "sa15"
+      ],
+      "commonsCats": [
+        "Buk-M1-2",
+        "9K317 Buk-M2"
+      ],
+      "wikiTitle": "Buk_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa20",
+      "navn": "SA-20 Gargoyle (S-300PMU1/2)",
+      "nato": "SA-20 Gargoyle",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-20",
+        "SA20",
+        "Gargoyle",
+        "S-300PMU",
+        "S-300PMU1",
+        "S-300PMU2",
+        "S-300PMU-2"
+      ],
+      "ligner_paa": [
+        "sa10",
+        "sa21",
+        "sa12"
+      ],
+      "commonsCats": [
+        "S-300PMU-2",
+        "S-300PM"
+      ],
+      "wikiTitle": "S-300_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa21",
+      "navn": "SA-21 Growler (S-400)",
+      "nato": "SA-21 Growler",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-21",
+        "SA21",
+        "Growler",
+        "S-400",
+        "S400",
+        "Triumf"
+      ],
+      "ligner_paa": [
+        "sa20",
+        "sa10",
+        "sa12"
+      ],
+      "commonsCats": [
+        "S-400 Triumf",
+        "5P85TE2"
+      ],
+      "wikiTitle": "S-400_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa22",
+      "navn": "SA-22 Greyhound (Pantsir-S1)",
+      "nato": "SA-22 Greyhound",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-22",
+        "SA22",
+        "Greyhound",
+        "Pantsir",
+        "Pantsir-S1",
+        "96K6"
+      ],
+      "ligner_paa": [
+        "sa15",
+        "sa11"
+      ],
+      "commonsCats": [
+        "Pantsir-S1",
+        "Pantsir-S2"
+      ],
+      "wikiTitle": "Pantsir_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sa27",
+      "navn": "SA-27 Gollum (Buk-M3)",
+      "nato": "SA-27 Gollum",
+      "kategori": "Russisk luftvern",
+      "alias": [
+        "SA-27",
+        "SA27",
+        "Gollum",
+        "Buk-M3",
+        "Buk M3",
+        "9K317M",
+        "Viking"
+      ],
+      "ligner_paa": [
+        "sa17",
+        "sa11",
+        "sa12"
+      ],
+      "commonsCats": [
+        "9K317M Buk-M3",
+        "Buk-M3"
+      ],
+      "wikiTitle": "Buk_missile_system",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "kuznetsov",
+      "navn": "Admiral Kuznetsov",
+      "nato": "Prosjekt 1143.5",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Kuznetsov",
+        "Admiral Kuznetsov",
+        "1143.5"
+      ],
+      "ligner_paa": [
+        "kirov",
+        "slava"
+      ],
+      "commonsCats": [
+        "Admiral Kuznetsov (ship, 1985)",
+        "Russian aircraft carrier Admiral Kuznetsov"
+      ],
+      "wikiTitle": "Russian_aircraft_carrier_Admiral_Kuznetsov",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "kirov",
+      "navn": "Kirov-klasse (Prosjekt 1144)",
+      "nato": "Prosjekt 1144",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Kirov",
+        "Pyotr Velikiy",
+        "Admiral Nakhimov",
+        "1144",
+        "Orlan"
+      ],
+      "ligner_paa": [
+        "slava",
+        "udaloy",
+        "sovremenny"
+      ],
+      "commonsCats": [
+        "Kirov-class battlecruisers",
+        "Pyotr Velikiy (ship, 1989)"
+      ],
+      "wikiTitle": "Kirov-class_battlecruiser",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "slava",
+      "navn": "Slava-klasse (Prosjekt 1164)",
+      "nato": "Prosjekt 1164",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Slava",
+        "Moskva",
+        "Marshal Ustinov",
+        "Varyag",
+        "1164",
+        "Atlant"
+      ],
+      "ligner_paa": [
+        "kirov",
+        "sovremenny",
+        "udaloy"
+      ],
+      "commonsCats": [
+        "Slava-class cruisers",
+        "Marshal Ustinov (ship, 1982)"
+      ],
+      "wikiTitle": "Slava-class_cruiser",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "gorshkov",
+      "navn": "Admiral Gorshkov-klasse (Prosjekt 22350)",
+      "nato": "Prosjekt 22350",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Gorshkov",
+        "Admiral Gorshkov",
+        "22350",
+        "Kasatonov",
+        "Golovko"
+      ],
+      "ligner_paa": [
+        "grigorovich",
+        "steregushchiy",
+        "udaloy"
+      ],
+      "commonsCats": [
+        "Admiral Gorshkov-class frigates",
+        "Admiral Gorshkov (ship, 2010)"
+      ],
+      "wikiTitle": "Admiral_Gorshkov-class_frigate",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "grigorovich",
+      "navn": "Admiral Grigorovich-klasse (Prosjekt 11356)",
+      "nato": "Prosjekt 11356",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Grigorovich",
+        "Admiral Grigorovich",
+        "11356",
+        "11356R",
+        "Makarov",
+        "Essen"
+      ],
+      "ligner_paa": [
+        "gorshkov",
+        "steregushchiy",
+        "udaloy"
+      ],
+      "commonsCats": [
+        "Admiral Grigorovich-class frigates",
+        "Admiral Grigorovich (ship, 2014)"
+      ],
+      "wikiTitle": "Admiral_Grigorovich-class_frigate",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "udaloy",
+      "navn": "Udaloy-klasse (Prosjekt 1155)",
+      "nato": "Prosjekt 1155",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Udaloy",
+        "1155",
+        "Fregat",
+        "Kulakov",
+        "Severomorsk"
+      ],
+      "ligner_paa": [
+        "sovremenny",
+        "slava",
+        "grigorovich"
+      ],
+      "commonsCats": [
+        "Udaloy-class destroyers",
+        "Severomorsk (ship, 1985)"
+      ],
+      "wikiTitle": "Udaloy-class_destroyer",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "sovremenny",
+      "navn": "Sovremenny-klasse (Prosjekt 956)",
+      "nato": "Prosjekt 956",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Sovremenny",
+        "Sovremennyy",
+        "956",
+        "Sarych"
+      ],
+      "ligner_paa": [
+        "udaloy",
+        "slava",
+        "kirov"
+      ],
+      "commonsCats": [
+        "Sovremennyy-class destroyers",
+        "Nastoychivyy (ship, 1991)"
+      ],
+      "wikiTitle": "Sovremenny-class_destroyer",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "steregushchiy",
+      "navn": "Steregushchiy-klasse (Prosjekt 20380)",
+      "nato": "Prosjekt 20380",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Steregushchiy",
+        "Steregushchy",
+        "20380"
+      ],
+      "ligner_paa": [
+        "gorshkov",
+        "buyanm",
+        "grigorovich"
+      ],
+      "commonsCats": [
+        "Steregushchiy-class corvettes",
+        "Soobrazitelnyy (ship, 2010)"
+      ],
+      "wikiTitle": "Steregushchiy-class_corvette",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "buyanm",
+      "navn": "Buyan-M-klasse (Prosjekt 21631)",
+      "nato": "Prosjekt 21631",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Buyan",
+        "Buyan-M",
+        "21631"
+      ],
+      "ligner_paa": [
+        "steregushchiy",
+        "ropucha"
+      ],
+      "commonsCats": [
+        "Buyan-M-class corvettes",
+        "Project 21631 ships"
+      ],
+      "wikiTitle": "Buyan-class_corvette",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "ropucha",
+      "navn": "Ropucha-klasse (Prosjekt 775)",
+      "nato": "Prosjekt 775",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Ropucha",
+        "775"
+      ],
+      "ligner_paa": [
+        "buyanm",
+        "steregushchiy"
+      ],
+      "commonsCats": [
+        "Ropucha-class landing ships",
+        "Project 775 ships"
+      ],
+      "wikiTitle": "Ropucha-class_landing_ship",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "borei",
+      "navn": "Borei-klasse (Prosjekt 955)",
+      "nato": "Prosjekt 955",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Borei",
+        "Borey",
+        "955",
+        "Dolgorukiy"
+      ],
+      "ligner_paa": [
+        "yasen"
+      ],
+      "commonsCats": [
+        "Borei-class submarines",
+        "Yuriy Dolgorukiy (submarine, 2008)"
+      ],
+      "wikiTitle": "Borei-class_submarine",
+      "customImages": [],
+      "customUrl": ""
+    },
+    {
+      "id": "yasen",
+      "navn": "Yasen-klasse (Prosjekt 885)",
+      "nato": "Prosjekt 885",
+      "kategori": "Russiske marinefartøy",
+      "alias": [
+        "Yasen",
+        "Yasen-M",
+        "885",
+        "Severodvinsk",
+        "Kazan"
+      ],
+      "ligner_paa": [
+        "borei"
+      ],
+      "commonsCats": [
+        "Yasen-class submarines",
+        "K-560 Severodvinsk"
+      ],
+      "wikiTitle": "Yasen-class_submarine",
+      "customImages": [],
+      "customUrl": ""
+    }
+  ]
+}
