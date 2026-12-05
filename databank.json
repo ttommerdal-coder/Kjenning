@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "updatedAt": "2026-12-05T08:34:13.985Z",
+  "updatedAt": "2026-12-05T08:42:49.745Z",
   "blockedImages": [
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Exocet_AM39_P1220892.jpg/960px-Exocet_AM39_P1220892.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/MICA_P1220883.jpg/960px-MICA_P1220883.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -134,16 +134,16 @@
     },
     {
       "id": "su35s",
-      "navn": "Su-35S (Flanker-E)",
-      "nato": "Flanker-E",
+      "navn": "Su-35S (Flanker-M)",
+      "nato": "Flanker-M",
       "kategori": "Russiske fly & helikoptre",
       "alias": [
         "Su-35",
         "Su35",
         "Su-35S",
         "Su35S",
-        "Flanker-E",
-        "Flanker E"
+        "Flanker-M",
+        "Flanker M"
       ],
       "ligner_paa": [
         "su27",
